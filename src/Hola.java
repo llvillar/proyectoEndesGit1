@@ -7,5 +7,6 @@ public class Hola {
         System.out.println("Hola master!");
 
         System.out.println("Hola!");
+        System.out.println("Cambios en la rama 2");
     }
 }
